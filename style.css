@@ -1,7 +1,15 @@
 @font-face {
     font-family: "Netflix Sans";
-    src: url('assets/fonts/NetflixSans-Regular.otf') format('truetype');
+    src: url('assets/fonts/NetflixSans-Regular.otf') format('opentype');
     font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Netflix Sans";
+    src: url('assets/fonts/NetflixSans-Bold.otf') format('opentype'),
+         url('assets/fonts/NetflixSans-Bold.otf') format('woff');
+    font-weight: 700;
     font-style: normal;
 }
 
@@ -17,20 +25,21 @@
     border: none;
 }
 
-body {
-    height: 100vh;
-    width: 100vw;
+html, body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
     background: #000;
     color: #fff;
     background-image: url('assets/fundo2.jpg');
     background-repeat: no-repeat;
     background-size: cover;
-
+    background-position: center;
 }
 
 body::before {
     content: "";
-    position: absolute;
+    position: fixed;
     inset: 0;
     background-color: rgba(0, 0, 0, 0.8);
     z-index: 0;
@@ -41,23 +50,35 @@ main, header, section, div {
     z-index: 1;
 }
 
+.header {
+    width: 100%;
+    height: auto;
+    padding: 1.5rem 1.8rem;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+
+}
+
 .header .header-container {
-    width: 90%;
     max-width: 1200px;
-    margin: auto;
+    width: 100%;
+    margin: 0 auto;
     display: flex;
     align-items: center;
+    justify-content: space-between;
 }
 
 .header .header-container .logo {
-    width: 147px;
-    margin: 1.5rem -0.3rem;
+    width: clamp(6rem, 10vw, 10rem);
+    height: auto;
 }
 
 .header .header-container .language-button {
     position: absolute;
     right: 6.2rem;
-    background-color: transparent;
+    background-color: rgba(22, 22, 22, 0.5);
     border: 1px solid #585858;
     border-radius: 0.2rem;
     color: #fff;
@@ -101,4 +122,105 @@ main, header, section, div {
 
 .header .header-container .sign-btn:hover {
     filter: brightness(0.8);
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.main .main-container {
+    max-width: 1200px;
+    width: 100%;
+}
+
+.main .texts .title {
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.main .texts .title span {
+    display: block;
+}
+
+.main .texts .subtitle {
+    font-size: clamp(0.4rem, 3vw, 1.3rem);
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+.main .texts .text {
+    width: 45vw;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(0.4rem, 2vw, 1rem);
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.main .input {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+}
+
+.main .input .email {
+    width: clamp(15rem, 30vw, 30rem);
+    height: clamp(2rem, 7vw, 3rem);
+    font-size: clamp(0.4rem, 2vw, 1rem);
+    padding: 0.8rem 1rem;
+    border: 1px solid #585858;
+    border-radius: 0.2rem;
+    background-color: rgba(22, 22, 22, 0.5);
+    color: #fff;
+    resize: none;
+}
+
+.main .input .email::placeholder {
+    color: #c3c3c3;
+    font-family: 'Netflix Sans', sans-serif;
+    font-weight: 400;
+    opacity: 1;
+    font-size: clamp(0.4rem, 2vw, 1rem);
+}
+
+.main .input .email:focus {
+    outline: 2px solid rgb(255, 255, 255);
+    outline-offset: 2px;
+}
+
+.main .input .email:focus::placeholder {
+    padding-bottom: 1rem 0;
+    font-size: clamp(0.3rem, 1vw, 0.8rem);
+}
+
+.main .input .get-started-btn {
+    height: clamp(2rem, 7vw, 3rem);
+    font-size: clamp(0.5rem, 3vw, 1.5rem);
+    border: 1px solid #e50914;
+    border-radius: 0.2rem;
+    background-color: #e50914;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    line-height: 1.2;
+}
+
+.main .input .get-started-btn:hover {
+    filter:brightness(0.8);
+}
+
+.main .input .fa-angle-right {
+    margin-left: 1rem;
+    font-size: 1.2rem;
 }
