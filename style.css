@@ -173,38 +173,46 @@ main, header, section, div {
     gap: 1rem;
 }
 
-.main .input .email {
-    width: clamp(15rem, 30vw, 30rem);
-    height: clamp(2rem, 7vw, 3rem);
+.main .input textarea {
+    position: relative;
+    width: clamp(15rem, 25vw, 30rem);
+    height: clamp(2rem, 8vw, 3.5rem);
     font-size: clamp(0.4rem, 2vw, 1rem);
-    padding: 0.8rem 1rem;
+    padding: 1.5rem 1rem 1rem 1rem;
     border: 1px solid #585858;
     border-radius: 0.2rem;
     background-color: rgba(22, 22, 22, 0.5);
     color: #fff;
     resize: none;
+    overflow: hidden;
 }
 
-.main .input .email::placeholder {
-    color: #c3c3c3;
-    font-family: 'Netflix Sans', sans-serif;
-    font-weight: 400;
-    opacity: 1;
-    font-size: clamp(0.4rem, 2vw, 1rem);
-}
-
-.main .input .email:focus {
+.main .input textarea:focus {
     outline: 2px solid rgb(255, 255, 255);
     outline-offset: 2px;
 }
 
-.main .input .email:focus::placeholder {
-    padding-bottom: 1rem 0;
-    font-size: clamp(0.3rem, 1vw, 0.8rem);
+.main .input label {
+    position: absolute;
+    left: 1rem;
+    top: 1rem;
+    color: #c3c3c3;
+    font-family: 'Netflix Sans', sans-serif;
+    font-weight: 400;
+    font-size: clamp(0.4rem, 2vw, 1rem);
+    pointer-events: none;
 }
 
+.input textarea:focus + label,
+.input textarea.filled + label {
+    top: 0.5rem;
+    font-size: clamp(0.3rem, 1.5vw, 0.8rem);
+}
+
+
+
 .main .input .get-started-btn {
-    height: clamp(2rem, 7vw, 3rem);
+    height: clamp(2rem, 8vw, 3.5rem);
     font-size: clamp(0.5rem, 3vw, 1.5rem);
     border: 1px solid #e50914;
     border-radius: 0.2rem;
@@ -223,4 +231,30 @@ main, header, section, div {
 .main .input .fa-angle-right {
     margin-left: 1rem;
     font-size: 1.2rem;
+}
+
+.main .temp-error {
+    visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    height: auto;
+    width: clamp(21rem , 45vw, 43rem);
+}
+
+.main #temp-text {
+    color: rgb(255, 55, 55);
+    font-size: clamp(0.4rem, 1.5vw, 0.8rem);
+    margin-top: 0.5rem;
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    text-align: left;
+}
+
+.main .fa-circle-xmark {
+    margin-right: 0.5rem;
+    padding-top: 0.6rem;
+    color: rgb(255, 55, 55);
+    font-size: clamp(0.6rem, 2.5vw, 1.2rem);
 }

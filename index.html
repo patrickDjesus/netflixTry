@@ -35,9 +35,13 @@
             <p class="text">Ready to watch? Enter your email to create or restart your membership.</p>
         </div>
         <div class="input">
-            <textarea name="email" class="email" placeholder="Email address"></textarea>
+            <textarea name="email" id="email" required></textarea>
+            <label for="email">Email address</label>
             <button class="get-started-btn">Get Started<i class="fa-solid fa-angle-right"></i></button>
-
+        </div>   
+        <div class="temp-error" id="email-error">
+            <i class="fa-regular fa-circle-xmark"></i>
+            <p id="temp-text">Email is required.</p>
         </div>
     </div>
 
