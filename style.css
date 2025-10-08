@@ -174,11 +174,18 @@ main, header, section, div {
 }
 
 .main .input textarea {
+<<<<<<< HEAD
     position: relative;
     width: clamp(15rem, 25vw, 30rem);
     height: clamp(2rem, 8vw, 3.5rem);
     font-size: clamp(0.4rem, 2vw, 1rem);
     padding: 1.5rem 1rem 1rem 1rem;
+=======
+    width: clamp(15rem, 25vw, 30rem);
+    height: clamp(2rem, 8vw, 3.5rem);
+    font-size: clamp(0.4rem, 2vw, 1rem);
+    padding: 1rem 1rem;
+>>>>>>> 48b77772c26a84a8e8e3366e025fe4ae1c80892c
     border: 1px solid #585858;
     border-radius: 0.2rem;
     background-color: rgba(22, 22, 22, 0.5);
@@ -201,6 +208,16 @@ main, header, section, div {
     font-weight: 400;
     font-size: clamp(0.4rem, 2vw, 1rem);
     pointer-events: none;
+<<<<<<< HEAD
+=======
+    transition: all 0.2s ease;
+}
+
+.input textarea:focus + label {
+    top: -0.010rem;
+    font-size: clamp(0.3rem, 1.5vw, 0.7rem);
+    color: #fff;
+>>>>>>> 48b77772c26a84a8e8e3366e025fe4ae1c80892c
 }
 
 .input textarea:focus + label,
@@ -233,6 +250,7 @@ main, header, section, div {
     font-size: 1.2rem;
 }
 
+<<<<<<< HEAD
 .main .temp-error {
     visibility: hidden;
     display: flex;
@@ -258,3 +276,5 @@ main, header, section, div {
     color: rgb(255, 55, 55);
     font-size: clamp(0.6rem, 2.5vw, 1.2rem);
 }
+=======
+>>>>>>> 48b77772c26a84a8e8e3366e025fe4ae1c80892c
