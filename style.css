@@ -8,7 +8,7 @@
 @font-face {
     font-family: "Netflix Sans";
     src: url('assets/fonts/NetflixSans-Bold.otf') format('opentype'),
-         url('assets/fonts/NetflixSans-Bold.otf') format('woff');
+        url('assets/fonts/NetflixSans-Bold.otf') format('woff');
     font-weight: 700;
     font-style: normal;
 }
@@ -25,7 +25,8 @@
     border: none;
 }
 
-html, body {
+html,
+body {
     height: 100%;
     width: 100%;
     margin: 0;
@@ -45,7 +46,10 @@ body::before {
     z-index: 0;
 }
 
-main, header, section, div {
+main,
+header,
+section,
+div {
     position: relative;
     z-index: 1;
 }
@@ -104,7 +108,7 @@ main, header, section, div {
     right: 1;
     top: 50%;
     padding-left: 1.5rem;
-    
+
 }
 
 .header .header-container .sign-btn {
@@ -126,7 +130,7 @@ main, header, section, div {
 
 .main {
     width: 100%;
-    height: 100vh;
+    height: 95.6vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -174,18 +178,11 @@ main, header, section, div {
 }
 
 .main .input textarea {
-<<<<<<< HEAD
     position: relative;
     width: clamp(15rem, 25vw, 30rem);
     height: clamp(2rem, 8vw, 3.5rem);
     font-size: clamp(0.4rem, 2vw, 1rem);
     padding: 1.5rem 1rem 1rem 1rem;
-=======
-    width: clamp(15rem, 25vw, 30rem);
-    height: clamp(2rem, 8vw, 3.5rem);
-    font-size: clamp(0.4rem, 2vw, 1rem);
-    padding: 1rem 1rem;
->>>>>>> 48b77772c26a84a8e8e3366e025fe4ae1c80892c
     border: 1px solid #585858;
     border-radius: 0.2rem;
     background-color: rgba(22, 22, 22, 0.5);
@@ -208,25 +205,13 @@ main, header, section, div {
     font-weight: 400;
     font-size: clamp(0.4rem, 2vw, 1rem);
     pointer-events: none;
-<<<<<<< HEAD
-=======
-    transition: all 0.2s ease;
 }
 
-.input textarea:focus + label {
-    top: -0.010rem;
-    font-size: clamp(0.3rem, 1.5vw, 0.7rem);
-    color: #fff;
->>>>>>> 48b77772c26a84a8e8e3366e025fe4ae1c80892c
-}
-
-.input textarea:focus + label,
-.input textarea.filled + label {
+.input textarea:focus+label,
+.input textarea.filled+label {
     top: 0.5rem;
     font-size: clamp(0.3rem, 1.5vw, 0.8rem);
 }
-
-
 
 .main .input .get-started-btn {
     height: clamp(2rem, 8vw, 3.5rem);
@@ -242,7 +227,7 @@ main, header, section, div {
 }
 
 .main .input .get-started-btn:hover {
-    filter:brightness(0.8);
+    filter: brightness(0.8);
 }
 
 .main .input .fa-angle-right {
@@ -250,14 +235,13 @@ main, header, section, div {
     font-size: 1.2rem;
 }
 
-<<<<<<< HEAD
 .main .temp-error {
     visibility: hidden;
     display: flex;
     align-items: center;
     justify-content: left;
     height: auto;
-    width: clamp(21rem , 45vw, 43rem);
+    width: clamp(21rem, 45vw, 43rem);
 }
 
 .main #temp-text {
@@ -276,5 +260,77 @@ main, header, section, div {
     color: rgb(255, 55, 55);
     font-size: clamp(0.6rem, 2.5vw, 1.2rem);
 }
-=======
->>>>>>> 48b77772c26a84a8e8e3366e025fe4ae1c80892c
+
+.divider {
+    display: block;
+    width: 100%;
+    height: 150px;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.transicao .brilho {
+  position: absolute;
+  top: 1.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%; 
+  height: 4rem;
+  background: linear-gradient(90deg, rgba(11,15,244,0) 0%, rgba(26, 27, 94, 0.8) 50%, rgba(11,15,244,0) 100%);
+  filter: blur(4px);
+  z-index: 2;
+  border-radius: 50%;
+}
+
+.catalogo .anuncio .img {
+    width: 5rem;
+    height: auto;
+}
+
+.catalogo .anuncio .rectangle {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.catalogo .anuncio .rectangle .texto {
+    display: inline-block;
+    align-items: center;
+    padding: 1rem 2rem;
+    margin-bottom: 1.5rem;
+    line-height: 0.6;
+}
+
+.catalogo .anuncio .rectangle .texto .title {
+    font-size: clamp(0.8rem, 2vw, 1.4rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-align: center;
+    padding: 0 1rem;
+
+}
+
+.catalogo .anuncio .rectangle .texto .paragraph {
+    display: inline-block;
+    font-size: clamp(0.4rem, 1.5vw, 1rem);
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.catalogo .anuncio .rectangle button {
+    position: relative;
+    width: clamp(6rem, 16vw, 9rem);
+    height: clamp(1.5rem, 5vw, 2.5rem);
+    font-size: clamp(0.4rem, 1.5vw, 1rem);
+    border: 1px solid #404358;
+    border-radius: 0.2rem;
+    background-color: #404358;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    top: 0;
+}
+

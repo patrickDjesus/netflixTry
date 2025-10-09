@@ -15,7 +15,7 @@
 <body>
     <header class="header">
         <div class="header-container">
-            <img src="assets/logo.png" alt="Netflix Logo" class="logo"> 
+            <img src="assets/logo.png" alt="Netflix Logo" class="logo">
             <!-- Botões do header -->
             <button class="language-button" id="languageBtn">
                 <img class="lang-icon" src="assets/translator.png" alt="Language Icon">
@@ -27,28 +27,57 @@
             </button>
         </div>
     </header>
-
-    <div class="main">
-        <div class="texts">
-            <h1 class="title">Unlimited movies, TV<span> shows, and more</span></h1>
-            <h2 class="subtitle">Starts at BRL 20.90. Cancel anytime.</h2>
-            <p class="text">Ready to watch? Enter your email to create or restart your membership.</p>
+    <section class="hero">
+        <div class="main">
+            <div class="texts">
+                <h1 class="title">Unlimited movies, TV<span> shows, and more</span></h1>
+                <h2 class="subtitle">Starts at BRL 20.90. Cancel anytime.</h2>
+                <p class="text">Ready to watch? Enter your email to create or restart your membership.</p>
+            </div>
+            <div class="input">
+                <textarea name="email" id="email" required></textarea>
+                <label for="email">Email address</label>
+                <button class="get-started-btn">Get Started<i class="fa-solid fa-angle-right"></i></button>
+            </div>
+            <div class="temp-error" id="email-error">
+                <i class="fa-regular fa-circle-xmark"></i>
+                <p id="temp-text">Email is required.</p>
+            </div>
         </div>
-        <div class="input">
-            <textarea name="email" id="email" required></textarea>
-            <label for="email">Email address</label>
-            <button class="get-started-btn">Get Started<i class="fa-solid fa-angle-right"></i></button>
-<<<<<<< HEAD
-        </div>   
-        <div class="temp-error" id="email-error">
-            <i class="fa-regular fa-circle-xmark"></i>
-            <p id="temp-text">Email is required.</p>
-=======
->>>>>>> 48b77772c26a84a8e8e3366e025fe4ae1c80892c
+    </section>
+    <div class="transicao">
+        <svg class="divider" viewBox="0 0 720 120" preserveAspectRatio="none">
+            <path d="M0,40 C180,10 540,10 720,40 L720,120 L0,120 Z" fill="#000" />
+
+            <path d="M0,40 C180,10 540,10 720,40" stroke="url(#grad)" stroke-width="3" fill="none" />
+
+            <defs>
+                <linearGradient id="grad" x1="12%" y1="0%" x2="92%" y2="0%">
+                    <stop offset="0%" stop-color="#0a0a0a" />
+                    <stop offset="15%" stop-color="#ff3366" />
+                    <stop offset="50%" stop-color="#ff0040" />
+                    <stop offset="85%" stop-color="#ff0040" />
+                    <stop offset="100%" stop-color="#0a0a0a" />
+                </linearGradient>
+            </defs>
+        </svg>
+        <div class="brilho">
         </div>
     </div>
 
 
+    <section class="catalogo">
+        <div class="anuncio">
+            <img src="assets/popcorn.png" alt="pipoca" class="img">
+            <div class="rectangle">
+                <div class="texto">
+                    <h1 class="title">The Netflix you love for just BRL 20.90.</h1>
+                    <p class="paragraph">Get our most affordable, ad-supported plan.</p>
+                </div>
+                <button>Learn More</button>
+            </div>
+        </div>
+    </section>
     <script src="assets/scripts/index.js"></script>
 </body>
 
